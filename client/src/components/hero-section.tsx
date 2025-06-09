@@ -53,7 +53,7 @@ export default function HeroSection() {
             Дизајн, SEO и маркетинг - сè на едно место.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
             <Button 
               onClick={() => scrollToSection('контакт')}
               className="bg-primary text-white px-8 py-4 text-lg font-semibold hover:bg-secondary transition-colors shadow-lg"
