@@ -74,22 +74,24 @@ export default function HeroSection() {
           </div>
           
           {/* Trust signals */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center opacity-60">
-            <div className="flex items-center justify-center">
-              <SiGoogle className="text-2xl text-gray-400 mr-2" />
-              <span className="text-sm text-gray-500">Google Partner</span>
-            </div>
-            <div className="flex items-center justify-center">
-              <SiFacebook className="text-2xl text-gray-400 mr-2" />
-              <span className="text-sm text-gray-500">Meta Partner</span>
-            </div>
-            <div className="flex items-center justify-center">
-              <Award className="text-2xl text-gray-400 mr-2" />
-              <span className="text-sm text-gray-500">5+ години искуство</span>
-            </div>
-            <div className="flex items-center justify-center">
-              <Shield className="text-2xl text-gray-400 mr-2" />
-              <span className="text-sm text-gray-500">SSL и безбедност</span>
+          <div className="flex justify-center">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-10 items-center opacity-60 max-w-4xl">
+              <div className="flex items-center justify-center">
+                <SiGoogle className="text-3xl text-gray-400 mr-3" />
+                <span className="text-base text-gray-500">Google Partner</span>
+              </div>
+              <div className="flex items-center justify-center">
+                <SiFacebook className="text-3xl text-gray-400 mr-3" />
+                <span className="text-base text-gray-500">Meta Partner</span>
+              </div>
+              <div className="flex items-center justify-center">
+                <Award className="text-3xl text-gray-400 mr-3" />
+                <span className="text-base text-gray-500">5+ години искуство</span>
+              </div>
+              <div className="flex items-center justify-center">
+                <Shield className="text-3xl text-gray-400 mr-3" />
+                <span className="text-base text-gray-500">SSL и безбедност</span>
+              </div>
             </div>
           </div>
         </div>
