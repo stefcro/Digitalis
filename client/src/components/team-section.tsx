@@ -13,8 +13,8 @@ export default function TeamSection() {
           {/* Team Member 1 */}
           <div className="text-center group slide-up">
             <img 
-              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-              alt="Professional headshot of young caucasian male tech developer with glasses" 
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
+              alt="Professional headshot of young male web designer" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform shadow-lg"
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Марко Петровски</h3>
@@ -25,8 +25,8 @@ export default function TeamSection() {
           {/* Team Member 2 */}
           <div className="text-center group slide-up">
             <img 
-              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-              alt="Professional headshot of digital marketing specialist" 
+              src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
+              alt="Professional headshot of female SEO specialist" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Ана Стојановска</h3>
@@ -37,8 +37,8 @@ export default function TeamSection() {
           {/* Team Member 3 */}
           <div className="text-center group slide-up">
             <img 
-              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-              alt="Professional headshot of young ads manager" 
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
+              alt="Professional headshot of young male ads manager" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Николовски</h3>
