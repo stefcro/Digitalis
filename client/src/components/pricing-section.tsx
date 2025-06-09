@@ -20,100 +20,119 @@ export default function PricingSection() {
           </p>
         </div>
         
-        <Card className="overflow-hidden shadow-xl slide-up">
-          <div className="bg-gradient-to-r from-primary to-secondary text-white text-center p-8">
-            <h3 className="text-2xl font-bold mb-2">Комплетен веб-сајт пакет</h3>
-            <p className="text-blue-100">Сè што ви треба за успешен онлајн присуство</p>
-          </div>
-          
-          <CardContent className="p-8">
-            <div className="grid md:grid-cols-2 gap-8">
-              <div>
-                <div className="text-center mb-8">
-                  <div className="text-5xl font-bold text-gray-900 mb-2">12,000</div>
-                  <div className="text-xl text-gray-600 mb-1">македонски денари</div>
-                  <div className="text-sm text-gray-500">еднократна уплата</div>
-                </div>
-                
-                <h4 className="font-bold text-lg mb-4">Што е вклучено:</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Професионален дизајн</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Респонзивен за сите уреди</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>SEO оптимизација</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Контакт форма</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>SSL сертификат</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Google Analytics</span>
-                  </li>
-                </ul>
+        <div className="grid md:grid-cols-2 gap-8">
+          {/* Step 1 - Initial Payment */}
+          <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200">
+            <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
+              <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
+                Чекор 1
               </div>
-              
-              <div>
-                <div className="text-center mb-8">
-                  <div className="text-5xl font-bold text-gray-900 mb-2">1,300</div>
-                  <div className="text-xl text-gray-600 mb-1">македонски денари</div>
-                  <div className="text-sm text-gray-500">месечно</div>
-                </div>
-                
-                <h4 className="font-bold text-lg mb-4">Месечно одржување:</h4>
-                <ul className="space-y-3">
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Хостинг и домен</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Технички суппорт</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Безбедносни ажурирања</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Бекап на податоци</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Брза поддршка</span>
-                  </li>
-                  <li className="flex items-center">
-                    <Check className="text-green-500 mr-3" size={20} />
-                    <span>Мали измени</span>
-                  </li>
-                </ul>
-              </div>
+              <h3 className="text-2xl font-bold mb-2">Почетна уплата</h3>
+              <p className="text-blue-100">Креирање на веб-сајтот</p>
             </div>
             
-            <div className="text-center mt-8 pt-8 border-t border-gray-200">
-              <Button 
-                onClick={() => scrollToSection('контакт')}
-                className="bg-primary text-white px-8 py-4 text-lg font-semibold hover:bg-secondary transition-colors shadow-lg"
-                size="lg"
-              >
-                <MessageCircle className="mr-2" size={20} />
-                Побарај понуда сега
-              </Button>
-              <p className="text-sm text-gray-500 mt-3">Без обврски - слободна консултација</p>
+            <CardContent className="p-8">
+              <div className="text-center mb-8">
+                <div className="text-5xl font-bold text-gray-900 mb-2">12,000</div>
+                <div className="text-xl text-gray-600 mb-1">MKD</div>
+                <div className="text-sm text-gray-500">еднократна уплата</div>
+              </div>
+              
+              <h4 className="font-bold text-lg mb-4">Што е вклучено:</h4>
+              <ul className="space-y-3">
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Професионален дизајн</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Респонзивен за сите уреди</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>SEO оптимизација</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Контакт форма</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>SSL сертификат</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Google Analytics</span>
+                </li>
+              </ul>
+            </CardContent>
+          </Card>
+
+          {/* Step 2 - Monthly Maintenance */}
+          <Card className="overflow-hidden shadow-xl slide-up border-2 border-emerald-200">
+            <div className="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white text-center p-6">
+              <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
+                Чекор 2
+              </div>
+              <h3 className="text-2xl font-bold mb-2">Месечно одржување</h3>
+              <p className="text-emerald-100">Континуирана грижа за вашиот сајт</p>
             </div>
-          </CardContent>
-        </Card>
+            
+            <CardContent className="p-8">
+              <div className="text-center mb-8">
+                <div className="text-5xl font-bold text-gray-900 mb-2">1,300</div>
+                <div className="text-xl text-gray-600 mb-1">MKD</div>
+                <div className="text-sm text-gray-500">месечно (минимум 12 месеци)</div>
+              </div>
+              
+              <h4 className="font-bold text-lg mb-4">Месечно одржување:</h4>
+              <ul className="space-y-3">
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Хостинг и домен</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Технички суппорт</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Безбедносни ажурирања</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Бекап на податоци</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Брза поддршка</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Мали измени</span>
+                </li>
+              </ul>
+            </CardContent>
+          </Card>
+        </div>
+        
+        <div className="text-center mt-12">
+          <div className="bg-gray-50 p-6 rounded-xl mb-8">
+            <h4 className="text-lg font-semibold text-gray-900 mb-2">Вкупна цена за првата година:</h4>
+            <div className="text-3xl font-bold text-primary">27,600 MKD</div>
+            <p className="text-gray-600 text-sm mt-2">12,000 MKD почетно + 12 × 1,300 MKD месечно</p>
+          </div>
+          
+          <Button 
+            onClick={() => scrollToSection('контакт')}
+            className="bg-primary text-white px-8 py-4 text-lg font-semibold hover:bg-secondary transition-colors shadow-lg"
+            size="lg"
+          >
+            <MessageCircle className="mr-2" size={20} />
+            Побарај понуда сега
+          </Button>
+          <p className="text-sm text-gray-500 mt-3">Без обврски - слободна консултација</p>
+        </div>
       </div>
     </section>
   );
