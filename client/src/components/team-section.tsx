@@ -25,7 +25,7 @@ export default function TeamSection() {
           {/* Team Member 2 */}
           <div className="text-center group slide-up">
             <img 
-              src="https://images.unsplash.com/photo-1494790108755-2616b612b789?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
               alt="Professional headshot of digital marketing specialist" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />

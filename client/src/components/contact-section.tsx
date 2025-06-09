@@ -95,7 +95,7 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <p className="text-gray-300">Email</p>
-                  <p className="text-xl font-semibold">info@digitaldizajn.mk</p>
+                  <p className="text-xl font-semibold">info@digitalis.mk</p>
                 </div>
               </div>
               
