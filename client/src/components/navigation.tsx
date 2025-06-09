@@ -43,6 +43,12 @@ export default function Navigation() {
             >
               Тим
             </button>
+            <button 
+              onClick={() => scrollToSection('faq')}
+              className="text-gray-600 hover:text-primary transition-colors"
+            >
+              ЧП
+            </button>
             <Button 
               onClick={() => scrollToSection('контакт')}
               className="bg-primary text-white hover:bg-secondary"
@@ -80,6 +86,12 @@ export default function Navigation() {
                 className="text-gray-600 hover:text-primary transition-colors text-left"
               >
                 Тим
+              </button>
+              <button 
+                onClick={() => scrollToSection('faq')}
+                className="text-gray-600 hover:text-primary transition-colors text-left"
+              >
+                ЧП
               </button>
               <Button 
                 onClick={() => scrollToSection('контакт')}

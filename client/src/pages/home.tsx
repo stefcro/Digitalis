@@ -4,6 +4,7 @@ import ServicesSection from "@/components/services-section";
 import ClientsSection from "@/components/clients-section";
 import PricingSection from "@/components/pricing-section";
 import TeamSection from "@/components/team-section";
+import FAQSection from "@/components/faq-section";
 import ContactSection from "@/components/contact-section";
 import Footer from "@/components/footer";
 
@@ -16,6 +17,7 @@ export default function Home() {
       <ClientsSection />
       <PricingSection />
       <TeamSection />
+      <FAQSection />
       <ContactSection />
       <Footer />
     </div>
