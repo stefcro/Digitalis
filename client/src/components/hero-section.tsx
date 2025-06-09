@@ -28,7 +28,7 @@ export default function HeroSection() {
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
                 <img 
-                  src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
                   alt="Happy business owner client" 
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
