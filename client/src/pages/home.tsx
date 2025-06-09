@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
 import ServicesSection from "@/components/services-section";
+import ClientsSection from "@/components/clients-section";
 import PricingSection from "@/components/pricing-section";
 import TeamSection from "@/components/team-section";
 import ContactSection from "@/components/contact-section";
@@ -12,6 +13,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <ServicesSection />
+      <ClientsSection />
       <PricingSection />
       <TeamSection />
       <ContactSection />
