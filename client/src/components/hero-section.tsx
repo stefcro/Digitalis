@@ -12,9 +12,9 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="pt-20 pb-16 bg-gradient-to-br from-blue-50 to-indigo-100">
+    <section className="pt-20 pb-8 bg-gradient-to-br from-blue-50 to-indigo-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12 fade-in">
+        <div className="text-center mb-8 fade-in">
           <div className="flex justify-center items-center space-x-4 mb-6">
             <div className="flex items-center bg-green-50 px-3 py-1 rounded-full">
               <div className="w-2 h-2 bg-green-500 rounded-full mr-2"></div>
@@ -53,7 +53,7 @@ export default function HeroSection() {
             Дизајн, SEO и маркетинг - сè на едно место.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
             <Button 
               onClick={() => scrollToSection('контакт')}
               className="bg-primary text-white px-8 py-4 text-lg font-semibold hover:bg-secondary transition-colors shadow-lg"
