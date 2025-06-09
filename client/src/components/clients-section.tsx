@@ -18,7 +18,7 @@ export default function ClientsSection() {
           <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src={structuralLogo} 
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVPppq82TtahKGIc1XMQv3i9gFZRC6GJuUw&s" 
                 alt="Structural company logo" 
                 className="w-24 h-24 object-contain"
               />
