@@ -20,7 +20,7 @@ export default function ClientsSection() {
               <img 
                 src={structuralLogo} 
                 alt="Structural company logo" 
-                className="w-32 h-20 object-contain"
+                className="w-24 h-24 object-contain"
               />
             </div>
             <div className="text-center">
@@ -50,7 +50,7 @@ export default function ClientsSection() {
               <img 
                 src={premiumfinanceLogo} 
                 alt="Premium Finance company logo" 
-                className="w-32 h-20 object-contain"
+                className="w-24 h-16 object-contain"
               />
             </div>
             <div className="text-center">
