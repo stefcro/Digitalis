@@ -35,7 +35,7 @@ export default function ClientsSection() {
               <img 
                 src={megatehnaLogo} 
                 alt="Megatehna company logo" 
-                className="w-40 h-16 object-contain"
+                className="w-32 h-12 object-contain"
               />
             </div>
             <div className="text-center">
