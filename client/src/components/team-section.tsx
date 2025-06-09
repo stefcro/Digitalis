@@ -37,8 +37,8 @@ export default function TeamSection() {
           {/* Team Member 3 */}
           <div className="text-center group slide-up">
             <img 
-              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-              alt="Professional headshot of business development manager" 
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
+              alt="Professional headshot of young ads manager" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Николовски</h3>
