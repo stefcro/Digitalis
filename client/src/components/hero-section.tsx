@@ -23,17 +23,17 @@ export default function HeroSection() {
             <div className="flex items-center space-x-1">
               <div className="flex -space-x-2">
                 <img 
-                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
                   alt="Satisfied client testimonial" 
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
                 <img 
-                  src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
                   alt="Happy business owner client" 
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
                 <img 
-                  src="https://images.unsplash.com/photo-1566492031773-4f4e44671d66?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
                   alt="Professional client portrait" 
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
