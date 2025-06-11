@@ -31,7 +31,7 @@ export default function ClientsSection() {
           <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=200&h=80&fit=crop&crop=center" 
+                src="/attached_assets/images_1749644079319.png" 
                 alt="Megatehna company logo" 
                 className="w-32 h-12 object-contain"
               />
