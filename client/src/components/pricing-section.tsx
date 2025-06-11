@@ -20,7 +20,7 @@ export default function PricingSection() {
           </p>
         </div>
         
-        <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-3 gap-8">
           {/* Step 1 - Initial Payment */}
           <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200">
             <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
