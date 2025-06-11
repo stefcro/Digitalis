@@ -14,10 +14,12 @@ export default function TeamSection() {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Team Member 1 */}
           <div className="text-center group slide-up">
-            <div className="mx-auto mb-4 group-hover:scale-105 transition-transform shadow-lg">
-              <ProfessionalPortrait />
-            </div>
-            <h3 className="text-xl font-bold text-gray-900 mb-2">Марко Петровски</h3>
+            <img 
+              src="/attached_assets/stef naocari crno bela_1749644211079.jpg" 
+              alt="Professional headshot of Stefan Tasevski" 
+              className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
+            />
+            <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Тасевски</h3>
             <p className="text-primary font-medium mb-2">Главен дизајнер</p>
             <p className="text-gray-600 text-sm">5+ години искуство во UX/UI дизајн и frontend развој</p>
           </div>
