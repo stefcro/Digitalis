@@ -23,15 +23,21 @@ export default function HeroSection() {
             </div>
             <div className="flex items-center space-x-1">
               <div className="flex -space-x-2">
-                <div className="border-2 border-white rounded-full">
-                  <ClientPortrait1 />
-                </div>
-                <div className="border-2 border-white rounded-full">
-                  <ClientPortrait2 />
-                </div>
-                <div className="border-2 border-white rounded-full">
-                  <ClientPortrait3 />
-                </div>
+                <img 
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  alt="Satisfied business client" 
+                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  alt="Happy female business owner" 
+                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
+                />
+                <img 
+                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
+                  alt="Professional male entrepreneur" 
+                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
+                />
               </div>
               <span className="text-sm text-gray-600 ml-2">100+ задоволни клиенти</span>
             </div>
