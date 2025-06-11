@@ -83,7 +83,7 @@ export default function ClientsSection() {
               />
               <div className="flex-1 text-center sm:text-left">
                 <p className="text-gray-600 italic text-lg mb-4">
-                  "Благодарение на Digitalis, нашиот онлајн присуство се зголеми за 300%"
+                  "Благодарение на Digitalis, имаме сајт кој функционира и 52% повеќе посети за 3 месеци. Почнавме и да продаваме и испорачуваме производи низ целата земја."
                 </p>
                 <div className="flex items-center justify-center sm:justify-start space-x-2 mb-2">
                   <div className="flex text-yellow-400">
