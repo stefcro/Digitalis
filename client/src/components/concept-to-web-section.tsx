@@ -15,7 +15,7 @@ export default function ConceptToWebSection() {
     {
       number: "01",
       title: "Концептуализација",
-      description: "Анализираме го вашиот бизнис, целната група и конкуренцијата за да создадеме јасна визија за вашиот веб-сајт.",
+      description: "Го анализираме вашиот бизнис, целната група и конкуренцијата за да создадеме јасна визија за вашиот веб-сајт.",
       icon: <Lightbulb className="text-yellow-500" size={40} />,
       color: "from-yellow-400 to-orange-500",
       bgColor: "bg-yellow-50",
@@ -42,7 +42,7 @@ export default function ConceptToWebSection() {
     },
     {
       number: "03",
-      title: "Воживување",
+      title: "Готов функционален сајт",
       description: "Го претвораме дизајнот во функционален, брз и SEO оптимизиран веб-сајт готов за лансирање.",
       icon: <Rocket className="text-green-500" size={40} />,
       color: "from-green-400 to-emerald-500",
