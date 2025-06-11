@@ -73,11 +73,40 @@ export default function ClientsSection() {
           </a>
         </div>
         
-        <div className="text-center mt-12">
-          <p className="text-gray-600 italic">
-            "Благодарение на Digitalis, нашиот онлајн присуство се зголеми за 300%"
-          </p>
-          <p className="text-sm text-gray-500 mt-2">- Генерален директор, Premium Finance</p>
+        <div className="flex flex-col items-center mt-12 space-y-4">
+          <div className="flex items-center space-x-4">
+            <img 
+              src="/images/professional-woman.svg" 
+              alt="Marketing Director" 
+              className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
+            />
+            <div className="text-left">
+              <p className="text-gray-600 italic text-lg">
+                "Благодарение на Digitalis, нашиот онлајн присуство се зголеми за 300%"
+              </p>
+              <div className="flex items-center space-x-2 mt-2">
+                <div className="flex text-yellow-400">
+                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                  </svg>
+                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                  </svg>
+                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                  </svg>
+                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                  </svg>
+                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                  </svg>
+                </div>
+                <span className="text-sm text-gray-500">5/5</span>
+              </div>
+              <p className="text-sm text-gray-500 mt-1">- Маркетинг директор, Мегатехна</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
