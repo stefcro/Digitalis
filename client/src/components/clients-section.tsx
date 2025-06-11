@@ -13,7 +13,12 @@ export default function ClientsSection() {
         
         <div className="grid md:grid-cols-3 gap-12 items-center justify-items-center">
           {/* Structural Logo */}
-          <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
+          <a 
+            href="https://www.structural.mk" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
+          >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVPppq82TtahKGIc1XMQv3i9gFZRC6GJuUw&s" 
@@ -25,10 +30,15 @@ export default function ClientsSection() {
               <h3 className="text-lg font-semibold text-gray-700 mb-1">STRUCTURAL</h3>
               <p className="text-sm text-gray-500">Архитектурска фирма</p>
             </div>
-          </div>
+          </a>
           
           {/* Megatehna Logo */}
-          <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
+          <a 
+            href="https://www.megatehna.com" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
+          >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
                 src="/images/megatehna-logo.png" 
@@ -40,10 +50,15 @@ export default function ClientsSection() {
               <h3 className="text-lg font-semibold text-gray-700 mb-1">МЕГАТЕХНА</h3>
               <p className="text-sm text-gray-500">Мебелски материјали</p>
             </div>
-          </div>
+          </a>
           
           {/* Premium Finance Logo */}
-          <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
+          <a 
+            href="https://www.premiumfinance.mk" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
+          >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
                 src="/images/premium-finance-logo.png" 
@@ -55,7 +70,7 @@ export default function ClientsSection() {
               <h3 className="text-lg font-semibold text-gray-700 mb-1">PREMIUM Finance</h3>
               <p className="text-sm text-gray-500">Финансиски услуги</p>
             </div>
-          </div>
+          </a>
         </div>
         
         <div className="text-center mt-12">
