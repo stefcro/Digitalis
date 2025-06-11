@@ -20,7 +20,7 @@ export default function PricingSection() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid lg:grid-cols-3 md:grid-cols-2 gap-8">
           {/* Step 1 - Initial Payment */}
           <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200">
             <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
@@ -114,6 +114,58 @@ export default function PricingSection() {
                 <li className="flex items-center">
                   <Check className="text-green-500 mr-3" size={20} />
                   <span>Мали измени</span>
+                </li>
+              </ul>
+            </CardContent>
+          </Card>
+
+          {/* Step 3 - Optional Services */}
+          <Card className="overflow-hidden shadow-xl slide-up border-2 border-purple-200 relative">
+            {/* Optional Badge */}
+            <div className="absolute top-4 right-4 bg-purple-600 text-white px-3 py-1 rounded-full text-xs font-semibold z-10">
+              ОПЦИОНАЛНО
+            </div>
+            
+            <div className="bg-gradient-to-r from-purple-500 to-purple-600 text-white text-center p-6">
+              <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
+                Чекор 3
+              </div>
+              <h3 className="text-2xl font-bold mb-2">Дополнителни услуги</h3>
+              <p className="text-purple-100">Напредни дигитални решенија</p>
+            </div>
+            
+            <CardContent className="p-8">
+              <div className="text-center mb-8">
+                <div className="text-4xl font-bold text-gray-900 mb-2">Custom</div>
+                <div className="text-xl text-gray-600 mb-1">цена</div>
+                <div className="text-sm text-gray-500">според потребите</div>
+              </div>
+              
+              <h4 className="font-bold text-lg mb-4">Дополнителни услуги:</h4>
+              <ul className="space-y-3">
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Meta Ads управување</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Управување социјални мрежи</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Напреден технички SEO</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Google Maps SEO</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Копирајтинг за блог/услуги</span>
+                </li>
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>UX дизајн</span>
                 </li>
               </ul>
             </CardContent>
