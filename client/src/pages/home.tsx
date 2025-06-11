@@ -3,6 +3,7 @@ import HeroSection from "@/components/hero-section";
 import ServicesSection from "@/components/services-section";
 import ClientsSection from "@/components/clients-section";
 import PricingSection from "@/components/pricing-section";
+import ConceptToWebSection from "@/components/concept-to-web-section";
 import TeamSection from "@/components/team-section";
 import FAQSection from "@/components/faq-section";
 import ContactSection from "@/components/contact-section";
@@ -16,6 +17,7 @@ export default function Home() {
       <ServicesSection />
       <ClientsSection />
       <PricingSection />
+      <ConceptToWebSection />
       <TeamSection />
       <FAQSection />
       <ContactSection />
