@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Rocket, Play } from "lucide-react";
+import { ClientPortrait1, ClientPortrait2, ClientPortrait3 } from "./client-portraits";
 import { SiGoogle, SiFacebook } from "react-icons/si";
 import { Award, Shield } from "lucide-react";
 
@@ -22,21 +23,15 @@ export default function HeroSection() {
             </div>
             <div className="flex items-center space-x-1">
               <div className="flex -space-x-2">
-                <img 
-                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
-                  alt="Satisfied client testimonial" 
-                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
-                />
-                <img 
-                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
-                  alt="Happy business owner client" 
-                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
-                />
-                <img 
-                  src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150" 
-                  alt="Professional client portrait" 
-                  className="w-8 h-8 rounded-full border-2 border-white object-cover"
-                />
+                <div className="border-2 border-white rounded-full">
+                  <ClientPortrait1 />
+                </div>
+                <div className="border-2 border-white rounded-full">
+                  <ClientPortrait2 />
+                </div>
+                <div className="border-2 border-white rounded-full">
+                  <ClientPortrait3 />
+                </div>
               </div>
               <span className="text-sm text-gray-600 ml-2">100+ задоволни клиенти</span>
             </div>
