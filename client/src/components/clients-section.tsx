@@ -76,7 +76,7 @@ export default function ClientsSection() {
         <div className="flex flex-col items-center mt-12 space-y-4">
           <div className="flex items-center space-x-4">
             <img 
-              src="/images/professional-woman.svg" 
+              src="https://images.unsplash.com/photo-1494790108755-2616b332c23c?w=64&h=64&fit=crop&crop=face" 
               alt="Marketing Director" 
               className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
             />
