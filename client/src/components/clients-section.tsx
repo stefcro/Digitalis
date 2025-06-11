@@ -73,38 +73,40 @@ export default function ClientsSection() {
           </a>
         </div>
         
-        <div className="flex flex-col items-center mt-12 space-y-4">
-          <div className="flex items-center space-x-4">
-            <img 
-              src="https://images.unsplash.com/photo-1494790108755-2616b332c23c?w=64&h=64&fit=crop&crop=face" 
-              alt="Marketing Director" 
-              className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
-            />
-            <div className="text-left">
-              <p className="text-gray-600 italic text-lg">
-                "Благодарение на Digitalis, нашиот онлајн присуство се зголеми за 300%"
-              </p>
-              <div className="flex items-center space-x-2 mt-2">
-                <div className="flex text-yellow-400">
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
-                  </svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
-                  </svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
-                  </svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
-                  </svg>
-                  <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
-                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
-                  </svg>
+        <div className="text-center mt-12 max-w-2xl mx-auto">
+          <div className="bg-white rounded-2xl p-8 shadow-lg">
+            <div className="flex flex-col sm:flex-row items-center sm:items-start space-y-4 sm:space-y-0 sm:space-x-6">
+              <img 
+                src="https://images.unsplash.com/photo-1494790108755-2616b332c23c?w=64&h=64&fit=crop&crop=face" 
+                alt="Marketing Director" 
+                className="w-16 h-16 rounded-full object-cover border-2 border-blue-200 flex-shrink-0"
+              />
+              <div className="flex-1 text-center sm:text-left">
+                <p className="text-gray-600 italic text-lg mb-4">
+                  "Благодарение на Digitalis, нашиот онлајн присуство се зголеми за 300%"
+                </p>
+                <div className="flex items-center justify-center sm:justify-start space-x-2 mb-2">
+                  <div className="flex text-yellow-400">
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                    </svg>
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                    </svg>
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                    </svg>
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                    </svg>
+                    <svg className="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                      <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                    </svg>
+                  </div>
+                  <span className="text-sm text-gray-500">5/5</span>
                 </div>
-                <span className="text-sm text-gray-500">5/5</span>
+                <p className="text-sm text-gray-500">- Маркетинг директор, Мегатехна</p>
               </div>
-              <p className="text-sm text-gray-500 mt-1">- Маркетинг директор, Мегатехна</p>
             </div>
           </div>
         </div>
