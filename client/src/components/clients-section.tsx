@@ -78,9 +78,9 @@ export default function ClientsSection() {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
               <div className="md:col-span-2 flex justify-center md:justify-start">
                 <img 
-                  src="https://images.unsplash.com/photo-1494790108755-2616b332c23c?w=80&h=80&fit=crop&crop=face" 
+                  src="/images/marketing-director.svg" 
                   alt="Marketing Director" 
-                  className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
+                  className="w-16 h-16 rounded-full object-cover border-2 border-blue-200 bg-gray-100"
                 />
               </div>
               <div className="md:col-span-10 text-center md:text-left">
