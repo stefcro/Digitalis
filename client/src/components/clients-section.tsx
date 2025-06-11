@@ -33,7 +33,7 @@ export default function ClientsSection() {
               <img 
                 src="/images/megatehna-logo.png" 
                 alt="Megatehna company logo" 
-                className="w-32 h-12 object-contain"
+                className="w-64 h-24 object-contain"
               />
             </div>
             <div className="text-center">
@@ -48,7 +48,7 @@ export default function ClientsSection() {
               <img 
                 src="/images/premium-finance-logo.png" 
                 alt="Premium Finance company logo" 
-                className="w-24 h-16 object-contain"
+                className="w-48 h-32 object-contain"
               />
             </div>
             <div className="text-center">
