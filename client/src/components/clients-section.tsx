@@ -46,13 +46,13 @@ export default function ClientsSection() {
           <div className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300">
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=200&h=80&fit=crop&crop=center" 
+                src="/images/premium-finance-logo.png" 
                 alt="Premium Finance company logo" 
                 className="w-24 h-16 object-contain"
               />
             </div>
             <div className="text-center">
-              <h3 className="text-lg font-semibold text-gray-700 mb-1">PREMIUM</h3>
+              <h3 className="text-lg font-semibold text-gray-700 mb-1">PREMIUM Finance</h3>
               <p className="text-sm text-gray-500">Финансиски услуги</p>
             </div>
           </div>
