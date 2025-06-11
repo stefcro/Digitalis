@@ -69,7 +69,7 @@ export default function ServicesSection() {
               </li>
               <li className="flex items-center text-sm text-gray-600">
                 <Check className="text-green-500 mr-2" size={16} />
-                Месечни извештаи
+                Техничка СЕО оптимизација
               </li>
             </ul>
           </div>
