@@ -33,13 +33,17 @@ export default function PricingSection() {
             
             <CardContent className="p-8">
               <div className="text-center mb-8">
-                <div className="text-5xl font-bold text-gray-900 mb-2">12,000</div>
+                <div className="text-5xl font-bold text-gray-900 mb-2">6,000</div>
                 <div className="text-xl text-gray-600 mb-1">MKD</div>
                 <div className="text-sm text-gray-500">еднократна уплата</div>
               </div>
               
               <h4 className="font-bold text-lg mb-4">Што е вклучено:</h4>
               <ul className="space-y-3">
+                <li className="flex items-center">
+                  <Check className="text-green-500 mr-3" size={20} />
+                  <span>Статичен веб-сајт со повеќе секции</span>
+                </li>
                 <li className="flex items-center">
                   <Check className="text-green-500 mr-3" size={20} />
                   <span>Професионален дизајн</span>
@@ -119,8 +123,8 @@ export default function PricingSection() {
         <div className="text-center mt-12">
           <div className="bg-gray-50 p-6 rounded-xl mb-8">
             <h4 className="text-lg font-semibold text-gray-900 mb-2">Вкупна цена за првата година:</h4>
-            <div className="text-3xl font-bold text-primary">27,600 MKD</div>
-            <p className="text-gray-600 text-sm mt-2">12,000 MKD почетно + 12 × 1,300 MKD месечно</p>
+            <div className="text-3xl font-bold text-primary">21,600 MKD</div>
+            <p className="text-gray-600 text-sm mt-2">6,000 MKD почетно + 12 × 1,300 MKD месечно</p>
           </div>
           
           <Button 
