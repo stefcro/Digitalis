@@ -1,3 +1,5 @@
+import ProfessionalPortrait from "./professional-portrait";
+
 export default function TeamSection() {
   return (
     <section id="тим" className="py-20 bg-white">
@@ -12,11 +14,9 @@ export default function TeamSection() {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Team Member 1 */}
           <div className="text-center group slide-up">
-            <img 
-              src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-              alt="Professional headshot of young caucasian male tech developer with glasses" 
-              className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform shadow-lg"
-            />
+            <div className="mx-auto mb-4 group-hover:scale-105 transition-transform shadow-lg">
+              <ProfessionalPortrait />
+            </div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Марко Петровски</h3>
             <p className="text-primary font-medium mb-2">Главен дизајнер</p>
             <p className="text-gray-600 text-sm">5+ години искуство во UX/UI дизајн и frontend развој</p>
