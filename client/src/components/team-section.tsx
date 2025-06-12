@@ -32,7 +32,7 @@ export default function TeamSection() {
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Ана Стојановска</h3>
-            <p className="text-primary font-medium mb-2">SEO стручњак</p>
+            <p className="text-primary font-medium mb-2">SEO/Meta Ads експерт</p>
             <p className="text-gray-600 text-sm">Специјалист за SEO оптимизација и дигитален маркетинг</p>
           </div>
           
