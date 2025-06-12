@@ -48,7 +48,7 @@ export default function ClientsSection() {
             </div>
             <div className="text-center">
               <h3 className="text-lg font-semibold text-gray-700 mb-1">МЕГАТЕХНА</h3>
-              <p className="text-sm text-gray-500">Мебелски материјали</p>
+              <p className="text-sm text-gray-500">Материјали за мебел и оков</p>
             </div>
           </a>
           
