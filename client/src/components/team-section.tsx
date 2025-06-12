@@ -21,7 +21,7 @@ export default function TeamSection() {
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Тасевски</h3>
             <p className="text-primary font-medium mb-2">Експерт за дигитален раст</p>
-            <p className="text-gray-600 text-sm">5+ години искуство во UX/UI дизајн и frontend развој</p>
+            <p className="text-gray-600 text-sm">Изработува дигитални стратегии за забрзан раст</p>
           </div>
           
           {/* Team Member 2 */}
@@ -45,7 +45,7 @@ export default function TeamSection() {
             />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Николовски</h3>
             <p className="text-primary font-medium mb-2">Веб дизајнер (HTML,JS,CSS)</p>
-            <p className="text-gray-600 text-sm">Google Ads и Facebook Ads сертифициран стручњак</p>
+            <p className="text-gray-600 text-sm">7+ години искуство со UX/UI и front-end развој</p>
           </div>
         </div>
         
