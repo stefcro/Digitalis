@@ -22,13 +22,18 @@ export default function PricingSection() {
         
         <div className="grid md:grid-cols-3 gap-8">
           {/* Step 1 - Initial Payment */}
-          <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200">
+          <div className="relative">
+            {/* Promotional Banner */}
+            <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-yellow-500 text-white px-4 py-1 rounded-full text-xs font-semibold shadow-lg z-10">
+              ПРОМОТИВНО
+            </div>
+            <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200 mt-3">
             <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
               <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                 Чекор 1
               </div>
               <h3 className="text-2xl font-bold mb-2">Почетна уплата</h3>
-              <p className="text-blue-100">Промотивна почетна цена за креација на сајтот и врзување со ваш домен</p>
+              <p className="text-blue-100">Еднократна цена за креација на сајтот и врзување со ваш домен</p>
             </div>
             
             <CardContent className="p-8">
@@ -71,6 +76,7 @@ export default function PricingSection() {
               </ul>
             </CardContent>
           </Card>
+          </div>
 
           {/* Step 2 - Monthly Maintenance */}
           <Card className="overflow-hidden shadow-xl slide-up border-2 border-emerald-200">
