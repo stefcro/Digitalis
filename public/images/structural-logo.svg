@@ -1,0 +1,9 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="96" height="96" rx="8" fill="#1E40AF"/>
+  <path d="M20 76V20H76V76M28 68V28H68V68" stroke="white" stroke-width="3" fill="none"/>
+  <rect x="36" y="36" width="8" height="8" fill="white"/>
+  <rect x="52" y="36" width="8" height="8" fill="white"/>
+  <rect x="36" y="52" width="8" height="8" fill="white"/>
+  <rect x="52" y="52" width="8" height="8" fill="white"/>
+  <text x="48" y="88" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8" font-weight="bold">STRUCTURAL</text>
+</svg>

@@ -21,7 +21,7 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYVPppq82TtahKGIc1XMQv3i9gFZRC6GJuUw&s" 
+                src="/images/structural-logo.svg" 
                 alt="Structural company logo" 
                 className="w-24 h-24 object-contain"
               />
@@ -78,7 +78,7 @@ export default function ClientsSection() {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
               <div className="md:col-span-2 flex justify-center md:justify-start">
                 <img 
-                  src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                  src="/images/marketing-director.svg" 
                   alt="Marketing Director" 
                   className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
                 />
