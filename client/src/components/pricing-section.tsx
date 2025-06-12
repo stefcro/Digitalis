@@ -28,7 +28,7 @@ export default function PricingSection() {
                 Чекор 1
               </div>
               <h3 className="text-2xl font-bold mb-2">Почетна уплата</h3>
-              <p className="text-blue-100">Креирање на веб-сајтот</p>
+              <p className="text-blue-100">Промотивна почетна цена за креација на сајтот и врзување со ваш домен</p>
             </div>
             
             <CardContent className="p-8">
