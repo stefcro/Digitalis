@@ -23,7 +23,7 @@ export default function PricingSection() {
         <div className="grid md:grid-cols-3 gap-8 items-stretch">
           {/* Step 1 - Initial Payment */}
           <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200 h-full flex flex-col">
-            <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
+            <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6 h-32 flex flex-col justify-center">
               <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                 Чекор 1
               </div>
@@ -74,7 +74,7 @@ export default function PricingSection() {
 
           {/* Step 2 - Monthly Maintenance */}
           <Card className="overflow-hidden shadow-xl slide-up border-2 border-emerald-200 h-full flex flex-col">
-            <div className="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white text-center p-6">
+            <div className="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white text-center p-6 h-32 flex flex-col justify-center">
               <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                 Чекор 2
               </div>
@@ -126,7 +126,7 @@ export default function PricingSection() {
               ОПЦИОНАЛНО
             </div>
             <Card className="overflow-hidden shadow-xl slide-up border-2 border-purple-200 mt-3 h-full flex flex-col">
-              <div className="bg-gradient-to-r from-purple-500 to-purple-600 text-white text-center p-6">
+              <div className="bg-gradient-to-r from-purple-500 to-purple-600 text-white text-center p-6 h-32 flex flex-col justify-center">
                 <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                   Чекор 3
                 </div>
@@ -136,7 +136,7 @@ export default function PricingSection() {
               
               <CardContent className="p-8 flex-1">
                 <div className="text-center mb-8">
-                  <div className="text-4xl font-bold text-gray-900 mb-2">Custom</div>
+                  <div className="text-5xl font-bold text-gray-900 mb-2">Custom</div>
                   <div className="text-xl text-gray-600 mb-1">цена</div>
                   <div className="text-sm text-gray-500">според потребите</div>
                 </div>
