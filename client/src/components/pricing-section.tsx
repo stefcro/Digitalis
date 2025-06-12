@@ -20,10 +20,10 @@ export default function PricingSection() {
           </p>
         </div>
         
-        <div className="grid md:grid-cols-3 gap-8 items-stretch">
+        <div className="grid md:grid-cols-3 gap-8">
           {/* Step 1 - Initial Payment */}
-          <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200 h-full flex flex-col">
-            <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6 h-32 flex flex-col justify-center">
+          <Card className="overflow-hidden shadow-xl slide-up border-2 border-blue-200">
+            <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center p-6">
               <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                 Чекор 1
               </div>
@@ -31,7 +31,7 @@ export default function PricingSection() {
               <p className="text-blue-100">Креирање на веб-сајтот</p>
             </div>
             
-            <CardContent className="p-8 flex-1">
+            <CardContent className="p-8">
               <div className="text-center mb-8">
                 <div className="text-5xl font-bold text-gray-900 mb-2">6,000</div>
                 <div className="text-xl text-gray-600 mb-1">MKD</div>
@@ -73,8 +73,8 @@ export default function PricingSection() {
           </Card>
 
           {/* Step 2 - Monthly Maintenance */}
-          <Card className="overflow-hidden shadow-xl slide-up border-2 border-emerald-200 h-full flex flex-col">
-            <div className="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white text-center p-6 h-32 flex flex-col justify-center">
+          <Card className="overflow-hidden shadow-xl slide-up border-2 border-emerald-200">
+            <div className="bg-gradient-to-r from-emerald-500 to-emerald-600 text-white text-center p-6">
               <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                 Чекор 2
               </div>
@@ -82,7 +82,7 @@ export default function PricingSection() {
               <p className="text-emerald-100">Континуирана грижа за вашиот сајт</p>
             </div>
             
-            <CardContent className="p-8 flex-1">
+            <CardContent className="p-8">
               <div className="text-center mb-8">
                 <div className="text-5xl font-bold text-gray-900 mb-2">1,300</div>
                 <div className="text-xl text-gray-600 mb-1">MKD</div>
@@ -120,13 +120,13 @@ export default function PricingSection() {
           </Card>
 
           {/* Step 3 - Optional Services */}
-          <div className="relative h-full flex flex-col">
+          <div className="relative">
             {/* Optional Banner */}
             <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-red-500 text-white px-4 py-1 rounded-full text-xs font-semibold shadow-lg z-10">
               ОПЦИОНАЛНО
             </div>
-            <Card className="overflow-hidden shadow-xl slide-up border-2 border-purple-200 mt-3 h-full flex flex-col">
-              <div className="bg-gradient-to-r from-purple-500 to-purple-600 text-white text-center p-6 h-32 flex flex-col justify-center">
+            <Card className="overflow-hidden shadow-xl slide-up border-2 border-purple-200 mt-3">
+              <div className="bg-gradient-to-r from-purple-500 to-purple-600 text-white text-center p-6">
                 <div className="inline-block bg-white/20 px-3 py-1 rounded-full text-sm font-medium mb-2">
                   Чекор 3
                 </div>
@@ -134,9 +134,9 @@ export default function PricingSection() {
                 <p className="text-purple-100">Напредни дигитални решенија</p>
               </div>
               
-              <CardContent className="p-8 flex-1">
+              <CardContent className="p-8">
                 <div className="text-center mb-8">
-                  <div className="text-5xl font-bold text-gray-900 mb-2">Custom</div>
+                  <div className="text-4xl font-bold text-gray-900 mb-2">Custom</div>
                   <div className="text-xl text-gray-600 mb-1">цена</div>
                   <div className="text-sm text-gray-500">според потребите</div>
                 </div>
