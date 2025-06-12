@@ -134,7 +134,7 @@ export default function PricingSection() {
                 <p className="text-purple-100">Напредни дигитални решенија</p>
               </div>
               
-              <CardContent className="p-8">
+              <CardContent className="p-8 flex-1">
                 <div className="text-center mb-8">
                   <div className="text-4xl font-bold text-gray-900 mb-2">Custom</div>
                   <div className="text-xl text-gray-600 mb-1">цена</div>
