@@ -15,7 +15,7 @@ export default function TeamSection() {
           {/* Team Member 1 */}
           <div className="text-center group slide-up">
             <img 
-              src="/images/stefan-tasevski.jpg" 
+              src="/images/stefan-tasevski-new.jpg" 
               alt="Professional headshot of Stefan Tasevski" 
               className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
             />
