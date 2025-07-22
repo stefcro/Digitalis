@@ -1,0 +1,125 @@
+# Digitalis Digital Marketing Agency
+
+## Overview
+A full-stack web application for a Macedonian digital marketing agency. The application serves as a service showcase and lead generation platform, featuring a modern React frontend with an Express.js backend for contact form handling. The site focuses on SEO services, Meta advertising, and social media management with 3-tier pricing packages in Macedonian language.
+
+## Recent Changes
+- **January 22, 2025**: Major pivot from web design agency to digital marketing services
+  - Updated hero section to focus on digital marketing for growing businesses
+  - Transformed services section to highlight SEO, Meta Ads, and social media management
+  - Replaced web design pricing with 3-tier marketing packages (14,500 / 24,500 / 36,500 MKD monthly)
+  - Updated trust signals to reflect Google Ads certification and Meta Marketing Partner status
+  - Maintained existing team structure and client testimonials
+
+## User Preferences
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Technology Stack**: React 18 with TypeScript, Vite for build tooling
+- **UI Framework**: Tailwind CSS with shadcn/ui component library
+- **Styling**: Modern CSS-in-JS approach with custom CSS variables for theming
+- **Responsive Design**: Mobile-first approach with responsive breakpoints
+- **Client-side Routing**: Wouter for lightweight routing
+- **State Management**: React Query (TanStack Query) for server state management
+
+### Backend Architecture
+- **Framework**: Express.js with TypeScript
+- **API Design**: RESTful API with JSON responses
+- **Request Handling**: Express middleware for JSON parsing and static file serving
+- **Error Handling**: Centralized error handling with proper HTTP status codes
+- **Development Setup**: Hot reload with Vite integration
+
+### Key Components
+
+#### Frontend Components
+1. **Landing Page Sections**: Hero, Services, Clients, Pricing, Team, FAQ, Contact
+2. **Navigation**: Smooth scroll navigation with mobile-responsive menu
+3. **Contact Form**: Form validation with React Hook Form and Zod schema validation
+4. **UI Components**: Reusable shadcn/ui components (Button, Card, Input, etc.)
+5. **Responsive Design**: Mobile-optimized layouts and components
+
+#### Backend Services
+1. **Contact API**: Handles form submissions with validation
+2. **Static File Serving**: Serves frontend assets and public files
+3. **Request Logging**: Development-friendly request/response logging
+4. **CORS and Security**: Basic security middleware setup
+
+### Data Flow
+
+#### Contact Form Submission
+1. User fills out contact form on frontend
+2. Form data validated with Zod schema on client-side
+3. POST request sent to `/api/contact` endpoint
+4. Backend validates data again using shared schema
+5. Contact submission stored in memory storage
+6. Success/error response sent back to client
+7. UI updated with toast notification
+
+#### Asset Management
+- Static assets served from `public` directory
+- Images and media files referenced via direct URLs
+- Build process optimizes and bundles assets
+
+### External Dependencies
+
+#### Frontend Dependencies
+- **React Ecosystem**: React, React-DOM, React Hook Form
+- **UI/Styling**: Tailwind CSS, shadcn/ui components, Lucide icons
+- **State Management**: TanStack React Query
+- **Validation**: Zod for schema validation
+- **Build Tools**: Vite, TypeScript, PostCSS
+
+#### Backend Dependencies
+- **Server Framework**: Express.js
+- **Database ORM**: Drizzle ORM (configured for PostgreSQL)
+- **Validation**: Zod for request validation
+- **Development**: tsx for TypeScript execution
+
+#### Database Configuration
+- **ORM**: Drizzle ORM with PostgreSQL dialect
+- **Schema**: Contact submissions table with proper TypeScript types
+- **Connection**: Environment variable-based database URL configuration
+- **Migrations**: Drizzle Kit for database migrations
+
+### Deployment Strategy
+
+#### Build Process
+1. **Frontend Build**: Vite builds React app to `dist/public` directory
+2. **Backend Build**: esbuild compiles TypeScript server to `dist/index.js`
+3. **Asset Organization**: Build scripts reorganize files for deployment compatibility
+
+#### Deployment Options
+1. **Static Deployment**: Frontend-only deployment (loses backend functionality)
+   - Files restructured from `dist/public/` to `dist/` root
+   - Contact form submissions won't work without backend
+2. **Full-Stack Deployment**: Complete application with Express server
+   - Requires autoscale deployment type
+   - Maintains all functionality including contact form
+
+#### Environment Configuration
+- **Development**: Vite dev server with Express middleware integration
+- **Production**: Express server serves static files and API endpoints
+- **Database**: PostgreSQL connection via environment variables
+
+#### Current Challenges
+- Build output structure mismatch between Vite configuration and deployment expectations
+- Multiple build scripts created to handle deployment structure fixes
+- Static vs. full-stack deployment configuration conflicts
+
+## Database Schema
+The application uses a simple contact submissions table:
+- `id`: Serial primary key
+- `name`: Required text field
+- `email`: Required email field  
+- `phone`: Optional phone number
+- `company`: Optional company name
+- `message`: Required message text
+- `created_at`: Timestamp with default now()
+
+## Security Considerations
+- Form validation on both client and server sides
+- CORS configuration for API endpoints
+- Environment variable protection for sensitive data
+- Input sanitization through Zod schema validation

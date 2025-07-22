@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Code, Menu, X } from "lucide-react";
+import { TrendingUp, Menu, X } from "lucide-react";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -19,7 +19,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
             <div className="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
-              <Code className="text-white text-sm" size={16} />
+              <TrendingUp className="text-white text-sm" size={16} />
             </div>
             <span className="text-xl font-bold text-gray-900">Digitalis</span>
           </div>
@@ -30,6 +30,12 @@ export default function Navigation() {
               className="text-gray-600 hover:text-primary transition-colors"
             >
               Услуги
+            </button>
+            <button 
+              onClick={() => scrollToSection('резултати')}
+              className="text-gray-600 hover:text-primary transition-colors"
+            >
+              Резултати
             </button>
             <button 
               onClick={() => scrollToSection('цени')}
@@ -74,6 +80,12 @@ export default function Navigation() {
                 className="text-gray-600 hover:text-primary transition-colors text-left"
               >
                 Услуги
+              </button>
+              <button 
+                onClick={() => scrollToSection('резултати')}
+                className="text-gray-600 hover:text-primary transition-colors text-left"
+              >
+                Резултати
               </button>
               <button 
                 onClick={() => scrollToSection('цени')}

@@ -44,14 +44,14 @@ export default function HeroSection() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Професионални<br />
-            <span className="text-primary">веб-сајтови</span> за<br />
-            вашиот бизнис
+            Дигитален маркетинг за<br />
+            <span className="text-primary">растечки бизниси</span> кои<br />
+            се готови да <em>престанат да погодуваат</em>
           </h1>
           
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Креираме модерни, брзи и ефективни веб-сајтови кои ќе го подигнат вашиот бизнис на следното ниво. 
-            Дизајн, SEO и маркетинг - сè на едно место.
+            Ние им помагаме на македонските компании заглавени помеѓу погодување и вистинскиот раст 
+            со стратешко SEO, Meta реклами и управување социјални мрежи.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
@@ -79,19 +79,19 @@ export default function HeroSection() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-10 items-center opacity-60 max-w-4xl">
               <div className="flex items-center justify-center">
                 <SiGoogle className="text-3xl text-gray-400 mr-3" />
-                <span className="text-base text-gray-500">Google Partner</span>
+                <span className="text-base text-gray-500">Google Ads сертификат</span>
               </div>
               <div className="flex items-center justify-center">
                 <SiFacebook className="text-3xl text-gray-400 mr-3" />
-                <span className="text-base text-gray-500">Meta Partner</span>
+                <span className="text-base text-gray-500">Meta Marketing Partner</span>
               </div>
               <div className="flex items-center justify-center">
                 <Award className="text-3xl text-gray-400 mr-3" />
-                <span className="text-base text-gray-500">5+ години искуство</span>
+                <span className="text-base text-gray-500">50+ успешни кампањи</span>
               </div>
               <div className="flex items-center justify-center">
                 <Shield className="text-3xl text-gray-400 mr-3" />
-                <span className="text-base text-gray-500">SSL и безбедност</span>
+                <span className="text-base text-gray-500">Гарантирани резултати</span>
               </div>
             </div>
           </div>

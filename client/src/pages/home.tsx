@@ -1,6 +1,7 @@
 import Navigation from "@/components/navigation";
 import HeroSection from "@/components/hero-section";
 import ServicesSection from "@/components/services-section";
+import ResultsSection from "@/components/results-section";
 import ClientsSection from "@/components/clients-section";
 import PricingSection from "@/components/pricing-section";
 import ConceptToWebSection from "@/components/concept-to-web-section";
@@ -15,6 +16,7 @@ export default function Home() {
       <Navigation />
       <HeroSection />
       <ServicesSection />
+      <ResultsSection />
       <ClientsSection />
       <PricingSection />
       <ConceptToWebSection />
