@@ -1,7 +1,7 @@
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Lightbulb, Layout, Rocket, ArrowRight, MessageCircle } from "lucide-react";
+import { Search, Target, TrendingUp, ArrowRight, MessageCircle } from "lucide-react";
 
 export default function ConceptToWebSection() {
   const scrollToSection = (sectionId: string) => {
@@ -14,44 +14,44 @@ export default function ConceptToWebSection() {
   const steps = [
     {
       number: "01",
-      title: "Концептуализација",
-      description: "Го анализираме вашиот бизнис, целната група и конкуренцијата за да создадеме јасна визија за вашиот веб-сајт.",
-      icon: <Lightbulb className="text-yellow-500" size={40} />,
-      color: "from-yellow-400 to-orange-500",
-      bgColor: "bg-yellow-50",
+      title: "SEO анализа и стратегија",
+      description: "Го анализираме вашиот бизнис, целната група и конкуренцијата за да создадеме јасна SEO стратегија што ќе ве постави на врвот.",
+      icon: <Search className="text-blue-500" size={40} />,
+      color: "from-blue-400 to-cyan-500",
+      bgColor: "bg-blue-50",
       details: [
-        "Бизнис анализа и истражување",
-        "Дефинирање на целна група",
-        "Конкурентска анализа",
-        "Стратегија за бренд позиционирање"
+        "Анализа на клучни зборови",
+        "Конкурентска SEO анализа",
+        "Техничко SEO ревизија",
+        "Локално SEO стратегија"
       ]
     },
     {
       number: "02",
-      title: "Креирање на дизајн",
-      description: "Создаваме детален wireframe и визуелен дизајн што ги одразува вашите вредности и привлекува клиенти.",
-      icon: <Layout className="text-blue-500" size={40} />,
-      color: "from-blue-400 to-purple-500",
-      bgColor: "bg-blue-50",
+      title: "Meta Ads кампањи",
+      description: "Создаваме таргетирани Facebook и Instagram реклами што ги привлекуваат вашите идеални клиенти и генерираат продажби.",
+      icon: <Target className="text-purple-500" size={40} />,
+      color: "from-purple-400 to-pink-500",
+      bgColor: "bg-purple-50",
       details: [
-        "Wireframe и архитектура",
-        "Визуелен дизајн систем",
-        "Респонзивен дизајн",
-        "UX/UI оптимизација"
+        "Audience истражување и сегментација",
+        "Креативни дизајни за реклами",
+        "A/B тестирање на кампањи",
+        "Ретаргетинг стратегии"
       ]
     },
     {
       number: "03",
-      title: "Готов функционален сајт",
-      description: "Го претвораме дизајнот во функционален, брз и SEO оптимизиран веб-сајт готов за лансирање.",
-      icon: <Rocket className="text-green-500" size={40} />,
+      title: "Социјални мрежи менаџмент",
+      description: "Го управуваме вашиот социјален присуство со квалитетна содржина, редовни објави и активно општење со публиката.",
+      icon: <TrendingUp className="text-green-500" size={40} />,
       color: "from-green-400 to-emerald-500",
       bgColor: "bg-green-50",
       details: [
-        "Развој и програмирање",
-        "SEO оптимизација",
-        "Тестирање и дебагирање",
-        "Лансирање и поддршка"
+        "Стратегија за содржина",
+        "Дизајн на социјални објави",
+        "Заедничко општење",
+        "Аналитика и извештаи"
       ]
     }
   ];
@@ -65,11 +65,11 @@ export default function ConceptToWebSection() {
             🚀 Комплетна услуга
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Немате веб-сајт?
+            Немате дигитална присутност?
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
-            Ќе го концептуализираме вашиот бизнис, ќе создадеме понуда и ќе направиме 
-            комплетен веб дизајн од почеток до крај
+            Ќе ја анализираме вашата целна група, ќе создадеме стратегија и ќе направиме 
+            комплетен дигитален маркетинг од почеток до крај
           </p>
           <div className="w-24 h-1 bg-gradient-to-r from-primary to-secondary mx-auto rounded-full"></div>
         </div>
@@ -125,9 +125,9 @@ export default function ConceptToWebSection() {
         <div className="text-center">
           <Card className="max-w-4xl mx-auto overflow-hidden shadow-xl border-0">
             <div className="bg-gradient-to-r from-primary to-secondary p-8 text-white">
-              <h3 className="text-3xl font-bold mb-4">Готови сте да започнете?</h3>
+              <h3 className="text-3xl font-bold mb-4">Готови сте да растете?</h3>
               <p className="text-xl opacity-90 mb-6">
-                Од идеја до реалност - ние се грижиме за сè
+                Од анализа до резултати - ние се грижиме за вашиот дигитален успех
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Button 
@@ -139,7 +139,7 @@ export default function ConceptToWebSection() {
                   Побарај бесплатна консултација
                 </Button>
                 <div className="text-sm opacity-80">
-                  💡 Без обврски - дискутираме за вашата идеја
+                  💡 Без обврски - дискутираме за вашата дигитална стратегија
                 </div>
               </div>
             </div>
@@ -147,16 +147,16 @@ export default function ConceptToWebSection() {
             <div className="bg-white p-6">
               <div className="grid md:grid-cols-3 gap-6 text-center">
                 <div>
-                  <div className="text-2xl font-bold text-primary mb-1">7-14</div>
-                  <div className="text-sm text-gray-600">дена за завршување</div>
+                  <div className="text-2xl font-bold text-primary mb-1">30-60</div>
+                  <div className="text-sm text-gray-600">дена за првите резултати</div>
                 </div>
                 <div>
-                  <div className="text-2xl font-bold text-primary mb-1">100%</div>
-                  <div className="text-sm text-gray-600">задоволни клиенти</div>
+                  <div className="text-2xl font-bold text-primary mb-1">4.8x</div>
+                  <div className="text-sm text-gray-600">просечен ROAS</div>
                 </div>
                 <div>
                   <div className="text-2xl font-bold text-primary mb-1">24/7</div>
-                  <div className="text-sm text-gray-600">поддршка</div>
+                  <div className="text-sm text-gray-600">мониторинг кампањи</div>
                 </div>
               </div>
             </div>
