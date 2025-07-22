@@ -43,7 +43,7 @@ export default function ClientsSection() {
               <img 
                 src="/images/megatehna-logo.avif" 
                 alt="Megatehna company logo" 
-                className="w-64 h-24 object-contain"
+                className="w-80 h-40 object-contain scale-125"
               />
             </div>
             <div className="text-center">
@@ -78,8 +78,8 @@ export default function ClientsSection() {
             <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
               <div className="md:col-span-2 flex justify-center md:justify-start">
                 <img 
-                  src="/images/stefan-tasevski.jpg" 
-                  alt="Stefan Tasevski - Marketing Director" 
+                  src="https://images.unsplash.com/photo-1580894908361-967195033215?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&h=687&q=80" 
+                  alt="Marija Petrovska - Marketing Director" 
                   className="w-16 h-16 rounded-full object-cover border-2 border-blue-200"
                 />
               </div>
