@@ -72,6 +72,82 @@ export default function HeroSection() {
             </Button>
           </div>
           
+          {/* Results Graphics */}
+          <div className="flex justify-center mb-12">
+            <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-5xl w-full border border-gray-100">
+              <div className="grid md:grid-cols-3 gap-8 mb-8">
+                {/* SEO Results */}
+                <div className="text-center">
+                  <div className="text-sm text-gray-500 mb-2">SEO Органски сообраќај</div>
+                  <div className="text-3xl font-bold text-green-600 mb-1">+137%</div>
+                  <div className="text-xs text-gray-400">за 6 месеци</div>
+                </div>
+                
+                {/* Meta Ads Results */}
+                <div className="text-center">
+                  <div className="text-sm text-gray-500 mb-2">Meta Ads ROAS</div>
+                  <div className="text-3xl font-bold text-blue-600 mb-1">4.8x</div>
+                  <div className="text-xs text-gray-400">возврат на инвестиција</div>
+                </div>
+                
+                {/* Social Media Results */}
+                <div className="text-center">
+                  <div className="text-sm text-gray-500 mb-2">Социјални мрежи ангажман</div>
+                  <div className="text-3xl font-bold text-purple-600 mb-1">+250%</div>
+                  <div className="text-xs text-gray-400">активни следбеници</div>
+                </div>
+              </div>
+              
+              {/* Growth Chart */}
+              <div className="relative h-48 bg-gradient-to-r from-gray-50 to-gray-100 rounded-xl p-6">
+                <div className="absolute inset-0 flex items-end justify-between px-6 pb-6">
+                  {/* Before bars */}
+                  <div className="flex items-end space-x-2">
+                    <div className="w-8 h-8 bg-gray-300 rounded-t opacity-60"></div>
+                    <div className="w-8 h-12 bg-gray-300 rounded-t opacity-60"></div>
+                    <div className="w-8 h-6 bg-gray-300 rounded-t opacity-60"></div>
+                  </div>
+                  
+                  {/* Arrow */}
+                  <div className="flex items-center">
+                    <svg className="w-16 h-8 text-primary" fill="currentColor" viewBox="0 0 64 32">
+                      <path d="M2 16 L52 16 M46 10 L52 16 L46 22" stroke="currentColor" strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
+                  </div>
+                  
+                  {/* After bars */}
+                  <div className="flex items-end space-x-2">
+                    <div className="w-8 h-24 bg-green-500 rounded-t shadow-lg"></div>
+                    <div className="w-8 h-32 bg-blue-500 rounded-t shadow-lg"></div>
+                    <div className="w-8 h-28 bg-purple-500 rounded-t shadow-lg"></div>
+                  </div>
+                </div>
+                
+                {/* Labels */}
+                <div className="absolute bottom-1 left-6 right-6 flex justify-between text-xs text-gray-500">
+                  <span>Пред</span>
+                  <span>По 6 месеци</span>
+                </div>
+              </div>
+              
+              {/* Bottom metrics */}
+              <div className="grid grid-cols-3 gap-4 mt-6 text-center">
+                <div>
+                  <div className="text-lg font-semibold text-gray-800">2,500+</div>
+                  <div className="text-xs text-gray-500">нови посетители месечно</div>
+                </div>
+                <div>
+                  <div className="text-lg font-semibold text-gray-800">850+</div>
+                  <div className="text-xs text-gray-500">квалитетни лидови</div>
+                </div>
+                <div>
+                  <div className="text-lg font-semibold text-gray-800">24/7</div>
+                  <div className="text-xs text-gray-500">мониторинг кампањи</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
           {/* Trust signals */}
           <div className="flex justify-center">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-10 items-center opacity-60 max-w-4xl">
