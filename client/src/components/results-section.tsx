@@ -42,7 +42,7 @@ export default function ResultsSection() {
             <div className="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
               <Clock className="text-orange-600" size={32} />
             </div>
-            <div className="text-4xl font-bold text-gray-900 mb-2">90</div>
+            <div className="text-4xl font-bold text-gray-900 mb-2">15-30</div>
             <p className="text-gray-600">Дена за првите резултати</p>
           </div>
         </div>
