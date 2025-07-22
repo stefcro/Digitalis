@@ -44,7 +44,7 @@ export default function HeroSection() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Комплетни <em className="not-italic font-light underline decoration-2 decoration-primary underline-offset-4">решенија за раст</em><br />
+            Комплетни <em className="font-bold italic text-primary">решенија за раст</em><br />
             на вашиот бизнис
           </h1>
           
