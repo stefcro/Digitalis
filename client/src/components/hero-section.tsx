@@ -44,8 +44,8 @@ export default function HeroSection() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            <span className="text-primary">комплетни дигитални решенија</span><br />
-            за раст на вашиот бизнис онлајн
+            Престанете да се надевате дека ќе ве најдат -<br />
+            <span className="text-primary">Ние ги правиме вашите клиенти да ве бараат</span>
           </h1>
           
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
