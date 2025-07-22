@@ -44,14 +44,12 @@ export default function HeroSection() {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
-            Дигитален маркетинг за<br />
-            <span className="text-primary">растечки бизниси</span> кои<br />
-            се готови да <em>престанат да погодуваат</em>
+            <span className="text-primary">комплетни дигитални решенија</span><br />
+            за раст на вашиот бизнис онлајн
           </h1>
           
           <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            Ние им помагаме на македонските компании заглавени помеѓу погодување и вистинскиот раст 
-            со стратешко SEO, Meta реклами и управување социјални мрежи.
+            Ние сме дигитална агенција која ви гарантира раст преку со стратешко SEO, Meta реклами и управување социјални мрежи.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
