@@ -41,7 +41,7 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="/images/megatehna-logo.avif" 
+                src="/images/megatehna-logo.png" 
                 alt="Megatehna company logo" 
                 className="w-80 h-40 object-contain scale-125"
               />
@@ -61,7 +61,7 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="/images/premium-finance-logo.avif" 
+                src="/images/premium-finance-logo.png" 
                 alt="Premium Finance company logo" 
                 className="w-48 h-32 object-contain"
               />
