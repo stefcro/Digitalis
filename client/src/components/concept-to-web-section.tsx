@@ -125,9 +125,9 @@ export default function ConceptToWebSection() {
         <div className="text-center">
           <Card className="max-w-4xl mx-auto overflow-hidden shadow-xl border-0">
             <div className="bg-gradient-to-r from-primary to-secondary p-8 text-white">
-              <h3 className="text-3xl font-bold mb-4">Готови сте да растете?</h3>
+              <h3 className="text-3xl font-bold mb-4">Закажете 15-минутен состанок со нас</h3>
               <p className="text-xl opacity-90 mb-6">
-                Од анализа до резултати - ние се грижиме за вашиот дигитален успех
+                Ќе ви објасниме како функционира нашиот систем и покажеме како им помагаме на бизниси како вашиот.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                 <Button 
