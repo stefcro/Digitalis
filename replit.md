@@ -4,6 +4,12 @@
 A full-stack web application for a Macedonian digital marketing agency. The application serves as a service showcase and lead generation platform, featuring a modern React frontend with an Express.js backend for contact form handling. The site focuses on SEO services, Meta advertising, and social media management with 3-tier pricing packages in Macedonian language.
 
 ## Recent Changes
+- **January 23, 2025**: Email functionality implemented for contact forms
+  - SendGrid integration complete and tested successfully
+  - Contact form submissions automatically email stefan.tasevski@gmail.com
+  - Includes all form details with proper Macedonian formatting
+  - Reply-to set to contact's email for easy responses
+  - Emails initially delivered to spam folder (user verified receipt)
 - **January 22, 2025**: Major pivot from web design agency to digital marketing services
   - Updated hero section to focus on digital marketing for growing businesses
   - Transformed services section to highlight SEO, Meta Ads, and social media management
