@@ -23,7 +23,7 @@ export async function sendContactNotification(contact: ContactSubmission): Promi
     
     const emailData = {
       to: 'stefan.tasevski@gmail.com',
-      from: 'stefan.tasevski@gmail.com', // Must be verified in SendGrid
+      from: 'noreply@digitalis.mk', // Different from address to avoid self-sending issues
       replyTo: contact.email, // Set reply-to to the contact's email
       subject: `Нова порака од ${contact.name} - Digitalis контакт форма`,
       html: `
