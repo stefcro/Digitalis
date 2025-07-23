@@ -40,12 +40,11 @@ export default function ClientsSection() {
             className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
-              <div className="w-80 h-40 bg-white rounded-lg flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-2xl font-bold text-purple-700 mb-1">МЕГАТЕХНА</div>
-                  <div className="text-sm text-gray-600">Материјали за мебел и оков</div>
-                </div>
-              </div>
+              <img 
+                src="/images/megatehna-logo.png" 
+                alt="Megatehna company logo" 
+                className="w-80 h-40 object-contain scale-125"
+              />
             </div>
             <div className="text-center">
               <h3 className="text-lg font-semibold text-gray-700 mb-1">МЕГАТЕХНА</h3>
@@ -61,12 +60,11 @@ export default function ClientsSection() {
             className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
-              <div className="w-48 h-32 bg-white rounded-lg flex items-center justify-center">
-                <div className="text-center">
-                  <div className="text-lg font-bold text-blue-700 mb-1">PREMIUM Finance</div>
-                  <div className="text-xs text-gray-600">Финансиски услуги</div>
-                </div>
-              </div>
+              <img 
+                src="/images/premium-finance-logo.png" 
+                alt="Premium Finance company logo" 
+                className="w-48 h-32 object-contain"
+              />
             </div>
             <div className="text-center">
               <h3 className="text-lg font-semibold text-gray-700 mb-1">PREMIUM Finance</h3>
