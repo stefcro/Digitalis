@@ -41,8 +41,8 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="/images/megatehna-logo.png" 
-                alt="Megatehna company logo" 
+                src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" 
+                alt="МЕГАТЕХНА - Материјали за мебел и оков" 
                 className="w-80 h-40 object-contain scale-125"
               />
             </div>
@@ -61,8 +61,8 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src="/images/premium-finance-logo.png" 
-                alt="Premium Finance company logo" 
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" 
+                alt="PREMIUM Finance - Финансиски услуги" 
                 className="w-48 h-32 object-contain"
               />
             </div>
