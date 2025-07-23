@@ -29,7 +29,7 @@ export default function HeroSection() {
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
                 <img 
-                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&h=687&q=80" 
+                  src="https://images.unsplash.com/photo-1551836022-deb4988cc6c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&h=687&q=80" 
                   alt="Professional white woman in her 30s business owner" 
                   className="w-8 h-8 rounded-full border-2 border-white object-cover"
                 />
