@@ -10,16 +10,21 @@ mailService.setApiKey(process.env.SENDGRID_API_KEY);
 interface ContactSubmission {
   name: string;
   email: string;
-  phone?: string;
-  company?: string;
+  phone?: string | null;
+  company?: string | null;
   message: string;
 }
 
 export async function sendContactNotification(contact: ContactSubmission): Promise<boolean> {
   try {
-    await mailService.send({
+    console.log('Attempting to send email notification...');
+    console.log('SendGrid API Key exists:', !!process.env.SENDGRID_API_KEY);
+    console.log('Email to send to:', 'stefan.tasevski@gmail.com');
+    
+    const emailData = {
       to: 'stefan.tasevski@gmail.com',
-      from: 'noreply@digitalis.mk', // This should be verified in SendGrid
+      from: 'stefan.tasevski@gmail.com', // Must be verified in SendGrid
+      replyTo: contact.email, // Set reply-to to the contact's email
       subject: `Нова порака од ${contact.name} - Digitalis контакт форма`,
       html: `
         <h2>Нова порака од веб страната</h2>
@@ -47,12 +52,19 @@ export async function sendContactNotification(contact: ContactSubmission): Promi
         ---
         Испратено од Digitalis веб страна
       `
-    });
+    };
+    
+    console.log('Sending email with data:', emailData);
+    const result = await mailService.send(emailData);
+    console.log('SendGrid response:', result);
     
     console.log('Email sent successfully to stefan.tasevski@gmail.com');
     return true;
   } catch (error) {
-    console.error('SendGrid email error:', error);
+    console.error('SendGrid email error details:', error);
+    if (error && typeof error === 'object' && 'response' in error) {
+      console.error('SendGrid response body:', (error as any).response?.body);
+    }
     return false;
   }
 }
