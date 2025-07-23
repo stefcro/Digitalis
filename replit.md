@@ -4,6 +4,11 @@
 A full-stack web application for a Macedonian digital marketing agency. The application serves as a service showcase and lead generation platform, featuring a modern React frontend with an Express.js backend for contact form handling. The site focuses on SEO services, Meta advertising, and social media management with 3-tier pricing packages in Macedonian language.
 
 ## Recent Changes
+- **January 23, 2025**: Fixed deployment build structure for static hosting
+  - Created `build-for-static.js` script to restructure build output
+  - Resolved issue where Vite built to `dist/public/` but deployment expected `dist/` root
+  - Build now correctly places `index.html` and `assets/` in deployment directory
+  - Added comprehensive deployment guide with both static and full-stack options
 - **January 23, 2025**: Contact form removed, replaced with simple contact information
   - Removed complex contact form due to deployment challenges
   - Simplified contact section to show only phone (+389 70 123 456) and email (info@digitalis.mk)
@@ -92,13 +97,15 @@ Preferred communication style: Simple, everyday language.
 
 #### Build Process
 1. **Frontend Build**: Vite builds React app to `dist/public` directory
-2. **Backend Build**: esbuild compiles TypeScript server to `dist/index.js`
-3. **Asset Organization**: Build scripts reorganize files for deployment compatibility
+2. **Static Restructuring**: `build-for-static.js` moves files from `dist/public/` to `dist/` root
+3. **Backend Build**: esbuild compiles TypeScript server to `dist/index.js`
+4. **Asset Organization**: Final structure matches static deployment expectations
 
 #### Deployment Options
-1. **Static Deployment**: Frontend-only deployment (loses backend functionality)
-   - Files restructured from `dist/public/` to `dist/` root
-   - Contact form submissions won't work without backend
+1. **Static Deployment**: Frontend-only deployment (recommended for current setup)
+   - Run `node build-for-static.js` to build and restructure files
+   - Files automatically moved from `dist/public/` to `dist/` root for compatibility
+   - Contact information displayed without backend dependency
 2. **Full-Stack Deployment**: Complete application with Express server
    - Requires autoscale deployment type
    - Maintains all functionality including contact form
