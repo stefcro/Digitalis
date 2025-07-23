@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { TrendingUp, Menu, X } from "lucide-react";
-import DigitalisLogo from "attached_assets/Pink Beige Soft Abstract Korean Vibe Cake Bakery Logo (1)_1753207560673.png";
+import DigitalisLogo from "@assets/Pink Beige Soft Abstract Korean Vibe Cake Bakery Logo (1)_1753207560673.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
