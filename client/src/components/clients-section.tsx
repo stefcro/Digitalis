@@ -1,5 +1,4 @@
 // Using direct image URLs for deployment compatibility
-import MegatehnaLogo from "@/assets/megatehna-logo.png"
 
 export default function ClientsSection() {
   return (
@@ -42,7 +41,7 @@ export default function ClientsSection() {
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
               <img 
-                src={MegatehnaLogo}
+                src="/images/megatehna-logo.png"
                 alt="Megatehna company logo" 
                 className="w-80 h-40 object-contain scale-125"
               />
