@@ -1,0 +1,67 @@
+<svg width="1080" height="1080" viewBox="0 0 1080 1080" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1080" height="1080" fill="white"/>
+  
+  <!-- Header -->
+  <rect width="1080" height="150" fill="#6366f1"/>
+  <circle cx="540" cy="75" r="30" fill="white"/>
+  <text x="540" y="85" text-anchor="middle" fill="#6366f1" font-family="Arial, sans-serif" font-size="16" font-weight="bold">D</text>
+  
+  <!-- Main content -->
+  <text x="540" y="220" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="40" font-weight="bold">
+    Зошто да чекате месеци
+  </text>
+  <text x="540" y="270" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="40" font-weight="bold">
+    за резултати?
+  </text>
+  
+  <!-- Timeline -->
+  <rect x="190" y="320" width="700" height="80" rx="40" fill="#fef3c7"/>
+  <text x="540" y="350" text-anchor="middle" fill="#d97706" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+    Првите резултати за 15-30 дена
+  </text>
+  <text x="540" y="380" text-anchor="middle" fill="#92400e" font-family="Arial, sans-serif" font-size="18">
+    Со нашиот доказан систем
+  </text>
+  
+  <!-- Benefits -->
+  <text x="90" y="470" fill="#1f2937" font-family="Arial, sans-serif" font-size="24" font-weight="bold">✓ SEO анализа и стратегија</text>
+  <text x="90" y="510" fill="#1f2937" font-family="Arial, sans-serif" font-size="24" font-weight="bold">✓ Meta реклами кампањи</text>
+  <text x="90" y="550" fill="#1f2937" font-family="Arial, sans-serif" font-size="24" font-weight="bold">✓ Управување социјални мрежи</text>
+  <text x="90" y="590" fill="#1f2937" font-family="Arial, sans-serif" font-size="24" font-weight="bold">✓ Месечни извештаи</text>
+  
+  <!-- Case study -->
+  <rect x="90" y="630" width="900" height="180" rx="20" fill="#f3f4f6" stroke="#6366f1" stroke-width="2"/>
+  <text x="540" y="670" text-anchor="middle" fill="#6366f1" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+    Студија на случај: МЕГАТЕХНА
+  </text>
+  <text x="540" y="710" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="20">
+    За 6 месеци постигнавме:
+  </text>
+  
+  <!-- Results grid -->
+  <text x="250" y="750" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif" font-size="28" font-weight="bold">+137%</text>
+  <text x="250" y="780" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="16">органски посети</text>
+  
+  <text x="540" y="750" text-anchor="middle" fill="#3b82f6" font-family="Arial, sans-serif" font-size="28" font-weight="bold">4.8x</text>
+  <text x="540" y="780" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="16">ROAS</text>
+  
+  <text x="830" y="750" text-anchor="middle" fill="#8b5cf6" font-family="Arial, sans-serif" font-size="28" font-weight="bold">250%+</text>
+  <text x="830" y="780" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="16">ангажман</text>
+  
+  <!-- CTA -->
+  <rect x="240" y="860" width="600" height="80" rx="40" fill="#6366f1"/>
+  <text x="540" y="910" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="28" font-weight="bold">
+    Започнете денес
+  </text>
+  
+  <!-- Price -->
+  <text x="540" y="980" text-anchor="middle" fill="#1f2937" font-family="Arial, sans-serif" font-size="20">
+    Пакети од 14,500 МКД месечно
+  </text>
+  
+  <!-- Brand -->
+  <text x="540" y="1040" text-anchor="middle" fill="#6366f1" font-family="Arial, sans-serif" font-size="28" font-weight="bold">
+    Digitalis
+  </text>
+</svg>
