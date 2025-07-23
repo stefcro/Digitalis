@@ -14,11 +14,9 @@ export default function TeamSection() {
         <div className="grid md:grid-cols-3 gap-8">
           {/* Team Member 1 */}
           <div className="text-center group slide-up">
-            <img 
-              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=300&q=80" 
-              alt="Professional headshot of Stefan Tasevski" 
-              className="w-32 h-32 rounded-full mx-auto mb-4 object-cover group-hover:scale-105 transition-transform"
-            />
+            <div className="w-32 h-32 rounded-full mx-auto mb-4 bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <span className="text-white font-bold text-3xl">СТ</span>
+            </div>
             <h3 className="text-xl font-bold text-gray-900 mb-2">Стефан Тасевски</h3>
             <p className="text-primary font-medium mb-2">Експерт за дигитален раст</p>
             <p className="text-gray-600 text-sm">Изработува дигитални стратегии за забрзан раст</p>

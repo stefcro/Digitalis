@@ -40,11 +40,12 @@ export default function ClientsSection() {
             className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
-              <img 
-                src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" 
-                alt="МЕГАТЕХНА - Материјали за мебел и оков" 
-                className="w-80 h-40 object-contain scale-125"
-              />
+              <div className="w-80 h-40 bg-white rounded-lg flex items-center justify-center">
+                <div className="text-center">
+                  <div className="text-2xl font-bold text-purple-700 mb-1">МЕГАТЕХНА</div>
+                  <div className="text-sm text-gray-600">Материјали за мебел и оков</div>
+                </div>
+              </div>
             </div>
             <div className="text-center">
               <h3 className="text-lg font-semibold text-gray-700 mb-1">МЕГАТЕХНА</h3>
@@ -60,11 +61,12 @@ export default function ClientsSection() {
             className="flex flex-col items-center space-y-4 group hover:scale-105 transition-transform duration-300"
           >
             <div className="bg-white p-8 rounded-2xl shadow-lg group-hover:shadow-xl transition-shadow">
-              <img 
-                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" 
-                alt="PREMIUM Finance - Финансиски услуги" 
-                className="w-48 h-32 object-contain"
-              />
+              <div className="w-48 h-32 bg-white rounded-lg flex items-center justify-center">
+                <div className="text-center">
+                  <div className="text-lg font-bold text-blue-700 mb-1">PREMIUM Finance</div>
+                  <div className="text-xs text-gray-600">Финансиски услуги</div>
+                </div>
+              </div>
             </div>
             <div className="text-center">
               <h3 className="text-lg font-semibold text-gray-700 mb-1">PREMIUM Finance</h3>
