@@ -110,9 +110,10 @@ Preferred communication style: Simple, everyday language.
 - **Database**: PostgreSQL connection via environment variables
 
 #### Current Challenges
-- Build output structure mismatch between Vite configuration and deployment expectations
-- Multiple build scripts created to handle deployment structure fixes
-- Static vs. full-stack deployment configuration conflicts
+- **Critical Issue**: Live site (digitalis.mk) deployed as static files only - missing Express backend
+- Contact form API endpoints return 404 on live domain
+- Email functionality works locally but fails on deployed site
+- Need to redeploy using Autoscale deployment type with proper backend build
 
 ## Database Schema
 The application uses a simple contact submissions table:
