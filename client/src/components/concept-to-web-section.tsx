@@ -21,7 +21,7 @@ export default function ConceptToWebSection() {
       bgColor: "bg-blue-50",
       details: [
         "Анализа на клучни зборови",
-        "Конкурентска SEO анализа",
+        "Конкурентска SEO анализа и стратегија",
         "Техничко SEO ревизија",
         "Локално SEO стратегија"
       ]
