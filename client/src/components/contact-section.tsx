@@ -43,7 +43,7 @@ export default function ContactSection() {
             <div className="flex items-center justify-center mt-8">
               <div className="flex items-center text-gray-300">
                 <MapPin className="mr-2" size={20} />
-                <span>Скопје, Македонија</span>
+                <span>Лондонска бб, Скопје, 1000</span>
               </div>
             </div>
             
