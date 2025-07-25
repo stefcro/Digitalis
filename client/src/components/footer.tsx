@@ -1,5 +1,5 @@
 import { Code } from "lucide-react";
-import { SiFacebook, SiInstagram, SiLinkedin } from "react-icons/si";
+import { SiFacebook, SiInstagram } from "react-icons/si";
 import DigitalisLogo from "@/assets/Digitalis Logo.png";
 
 export default function Footer() {
@@ -23,22 +23,20 @@ export default function Footer() {
 
           <div className="flex justify-center space-x-6 mb-8">
             <a
-              href="#"
+              href="https://www.facebook.com/profile.php?id=61573559005978"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-gray-400 hover:text-white transition-colors"
             >
               <SiFacebook size={24} />
             </a>
             <a
-              href="#"
+              href="https://www.instagram.com/digitalisagencija/"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-gray-400 hover:text-white transition-colors"
             >
               <SiInstagram size={24} />
-            </a>
-            <a
-              href="#"
-              className="text-gray-400 hover:text-white transition-colors"
-            >
-              <SiLinkedin size={24} />
             </a>
           </div>
 

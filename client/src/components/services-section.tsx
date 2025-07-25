@@ -93,9 +93,9 @@ export default function ServicesSection() {
             <div className="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-200 transition-colors">
               <Users className="text-2xl text-purple-600" size={32} />
             </div>
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">Управување социјални мрежи</h3>
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">Водење на социјални мрежи</h3>
             <p className="text-gray-600 mb-6">
-              Професионално управување на вашите социјални профили со квалитетна содржина и континуирана заедница.
+              Професионално управување на вашите социјални профили, креирање на квалитетни содржини со распоред и календар за објавување.
             </p>
             <div className="bg-gradient-to-r from-purple-50 to-pink-50 p-4 rounded-lg mb-4">
               <div className="flex items-center justify-between text-sm">
