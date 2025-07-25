@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { TrendingUp, Menu, X } from "lucide-react";
-// Use logo from public directory
+import DigitalisLogo from "@/assets/Digitalis Logo.png";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -20,7 +20,7 @@ export default function Navigation() {
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-2">
             <img
-              src="/images/digitalis-logo.png"
+              src={DigitalisLogo}
               alt="Digitalis Logo"
               className="w-10 h-10 rounded-full object-contain"
             />
